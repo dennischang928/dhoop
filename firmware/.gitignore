@@ -1,0 +1,8 @@
+# PlatformIO build output and IDE files
+.pio/
+.vscode/
+
+# Generated ESP-IDF configs (sdkconfig.defaults is the source of truth)
+sdkconfig
+sdkconfig.*
+!sdkconfig.defaults

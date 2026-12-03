@@ -1,0 +1,507 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05A3BCE64B87ED9E9BA79028 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B954428A2977979E69623352 /* SettingsView.swift */; };
+		0D84C45CDD4AE920561C2125 /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8541274B9F39E51097F75247 /* Profile.swift */; };
+		0FCE3DE907B2E741CF69CB3A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D65856C9281954A40B1EA12 /* ContentView.swift */; };
+		16BFBAA022743EC35A0B4AAD /* Calories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82F91776A45610DB538F0244 /* Calories.swift */; };
+		1BEDCC8C8D59A87B22A40D90 /* housing.obj in Resources */ = {isa = PBXBuildFile; fileRef = 03C1C2A67569180C39B80768 /* housing.obj */; };
+		1E5C1B339B63487D9FE63310 /* TrendsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 491421F3E7261A266321FF5E /* TrendsView.swift */; };
+		2D0BB88DE6A41393472D2FDA /* housing.obj in Resources */ = {isa = PBXBuildFile; fileRef = 03C1C2A67569180C39B80768 /* housing.obj */; };
+		30DB47C2E190B40E07BEA8D7 /* Onboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11005469E1F561769AB31B92 /* Onboarding.swift */; };
+		35A793EB6AFCC32F361DFB91 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C82077BA6112E48366CE0AF /* Assets.xcassets */; };
+		41BB81A451A34D2372A061E8 /* Demo.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6FF797B1C872905EF8465D8 /* Demo.swift */; };
+		4AFB2FC481A0405A82C94E5A /* NowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2D8045CA5544DEF04C4C8AA /* NowView.swift */; };
+		4BA7245617656441F17455A4 /* Recorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E65ED4329341A05ED0ED7CA /* Recorder.swift */; };
+		5B988C4395B3163C6824B149 /* SensorLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = A441A29B3D9D4D2A092EBADA /* SensorLink.swift */; };
+		5DC6F1327C5433536CE54F27 /* DhoopApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 675E20F59F6AD029588A436A /* DhoopApp.swift */; };
+		5E0AA006A3996001FDDEA0E6 /* PairView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE53C9EDCADB551EF067ED70 /* PairView.swift */; };
+		5F18502EC62E63C3F56613D6 /* History.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71B187BBEC34F44F802D7414 /* History.swift */; };
+		605832DD6338F914F7FFE671 /* DhoopApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 675E20F59F6AD029588A436A /* DhoopApp.swift */; };
+		6BAF5DF6D5B60D0BFA0A94DD /* PairView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE53C9EDCADB551EF067ED70 /* PairView.swift */; };
+		7352271B4CD59ED54CDD1003 /* Onboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11005469E1F561769AB31B92 /* Onboarding.swift */; };
+		7A473924C63900A7721E57FB /* History.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71B187BBEC34F44F802D7414 /* History.swift */; };
+		7BAAB7926D4BC52A7E8D50BA /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B954428A2977979E69623352 /* SettingsView.swift */; };
+		8D8BBC13ED6C61A3517393B2 /* Housing.swift in Sources */ = {isa = PBXBuildFile; fileRef = C703807B65FF3EAFB6E459B2 /* Housing.swift */; };
+		918BA3819A2F1B3EE1384FCC /* WearGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67A184E60BEF41A513EA70A0 /* WearGuide.swift */; };
+		9514499E45439244439065E6 /* WearGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67A184E60BEF41A513EA70A0 /* WearGuide.swift */; };
+		95FAEB3DFA5130E459A9501C /* Housing.swift in Sources */ = {isa = PBXBuildFile; fileRef = C703807B65FF3EAFB6E459B2 /* Housing.swift */; };
+		978FE65937E34335FF5BDE73 /* SensorLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = A441A29B3D9D4D2A092EBADA /* SensorLink.swift */; };
+		9B765FDE70B4DEBF54C69DD2 /* Recorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E65ED4329341A05ED0ED7CA /* Recorder.swift */; };
+		B2FBF47D11201E2B19CE4F6C /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8541274B9F39E51097F75247 /* Profile.swift */; };
+		BA3230CBB73F1431389B2B32 /* NowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2D8045CA5544DEF04C4C8AA /* NowView.swift */; };
+		BAEE6132DE3713995E3CE6AF /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 569DD5984FEBFA301DAC537A /* Components.swift */; };
+		C48D09C61948AF1401F6476D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C82077BA6112E48366CE0AF /* Assets.xcassets */; };
+		CA7D50D7ADE84D666E07D1E3 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 569DD5984FEBFA301DAC537A /* Components.swift */; };
+		CC83E7FB354B164FFD6EA129 /* Calories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82F91776A45610DB538F0244 /* Calories.swift */; };
+		D40EBACBED4B2985344E54A5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D65856C9281954A40B1EA12 /* ContentView.swift */; };
+		D47482CCF6CC664E76B49A7F /* Demo.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6FF797B1C872905EF8465D8 /* Demo.swift */; };
+		F6578EE1C5067B7895D84785 /* TrendsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 491421F3E7261A266321FF5E /* TrendsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		03C1C2A67569180C39B80768 /* housing.obj */ = {isa = PBXFileReference; lastKnownFileType = text; path = housing.obj; sourceTree = "<group>"; };
+		11005469E1F561769AB31B92 /* Onboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Onboarding.swift; sourceTree = "<group>"; };
+		27539C2760A66D1917CE63AA /* Dhoop.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Dhoop.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2E65ED4329341A05ED0ED7CA /* Recorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recorder.swift; sourceTree = "<group>"; };
+		491421F3E7261A266321FF5E /* TrendsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendsView.swift; sourceTree = "<group>"; };
+		4D65856C9281954A40B1EA12 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		569DD5984FEBFA301DAC537A /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		675E20F59F6AD029588A436A /* DhoopApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DhoopApp.swift; sourceTree = "<group>"; };
+		67A184E60BEF41A513EA70A0 /* WearGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WearGuide.swift; sourceTree = "<group>"; };
+		71B187BBEC34F44F802D7414 /* History.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = History.swift; sourceTree = "<group>"; };
+		7C82077BA6112E48366CE0AF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		82F91776A45610DB538F0244 /* Calories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Calories.swift; sourceTree = "<group>"; };
+		8541274B9F39E51097F75247 /* Profile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Profile.swift; sourceTree = "<group>"; };
+		A441A29B3D9D4D2A092EBADA /* SensorLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorLink.swift; sourceTree = "<group>"; };
+		A6FF797B1C872905EF8465D8 /* Demo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Demo.swift; sourceTree = "<group>"; };
+		B954428A2977979E69623352 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BF2D1A7C2672E171BDFBEB53 /* DhoopMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = DhoopMac.app; path = Dhoop.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C703807B65FF3EAFB6E459B2 /* Housing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Housing.swift; sourceTree = "<group>"; };
+		F2D8045CA5544DEF04C4C8AA /* NowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowView.swift; sourceTree = "<group>"; };
+		FE53C9EDCADB551EF067ED70 /* PairView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0C4F15A8E25956A41669C776 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				03C1C2A67569180C39B80768 /* housing.obj */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		2E286D820A29CD1FC970A047 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				27539C2760A66D1917CE63AA /* Dhoop.app */,
+				BF2D1A7C2672E171BDFBEB53 /* DhoopMac.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3314C1331113BA05C87556A5 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				7C82077BA6112E48366CE0AF /* Assets.xcassets */,
+				82F91776A45610DB538F0244 /* Calories.swift */,
+				569DD5984FEBFA301DAC537A /* Components.swift */,
+				4D65856C9281954A40B1EA12 /* ContentView.swift */,
+				A6FF797B1C872905EF8465D8 /* Demo.swift */,
+				675E20F59F6AD029588A436A /* DhoopApp.swift */,
+				71B187BBEC34F44F802D7414 /* History.swift */,
+				C703807B65FF3EAFB6E459B2 /* Housing.swift */,
+				F2D8045CA5544DEF04C4C8AA /* NowView.swift */,
+				11005469E1F561769AB31B92 /* Onboarding.swift */,
+				FE53C9EDCADB551EF067ED70 /* PairView.swift */,
+				8541274B9F39E51097F75247 /* Profile.swift */,
+				2E65ED4329341A05ED0ED7CA /* Recorder.swift */,
+				A441A29B3D9D4D2A092EBADA /* SensorLink.swift */,
+				B954428A2977979E69623352 /* SettingsView.swift */,
+				491421F3E7261A266321FF5E /* TrendsView.swift */,
+				67A184E60BEF41A513EA70A0 /* WearGuide.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		4EAAE20052766F0343ED03E1 = {
+			isa = PBXGroup;
+			children = (
+				0C4F15A8E25956A41669C776 /* Resources */,
+				3314C1331113BA05C87556A5 /* Sources */,
+				2E286D820A29CD1FC970A047 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3DEC17111E7F371CC70585A0 /* Dhoop */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 441AF9FDEFC6520E456B7D70 /* Build configuration list for PBXNativeTarget "Dhoop" */;
+			buildPhases = (
+				CB2F6DA2A0CD2E402B3F1149 /* Sources */,
+				7467279E9EFCBF9EC37155DD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Dhoop;
+			packageProductDependencies = (
+			);
+			productName = Dhoop;
+			productReference = 27539C2760A66D1917CE63AA /* Dhoop.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8E13F5D27E41A4403C2DCBF4 /* DhoopMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 61F005D78C4D7BA080A4989B /* Build configuration list for PBXNativeTarget "DhoopMac" */;
+			buildPhases = (
+				F3215DC93712796AD8D78426 /* Sources */,
+				1973D38073754A6F30D3057B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DhoopMac;
+			packageProductDependencies = (
+			);
+			productName = DhoopMac;
+			productReference = BF2D1A7C2672E171BDFBEB53 /* DhoopMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B3A025700582564444A4C0DA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					3DEC17111E7F371CC70585A0 = {
+						ProvisioningStyle = Automatic;
+					};
+					8E13F5D27E41A4403C2DCBF4 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 0B0BB35BC11E2719F9B0B912 /* Build configuration list for PBXProject "Dhoop" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4EAAE20052766F0343ED03E1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2E286D820A29CD1FC970A047 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3DEC17111E7F371CC70585A0 /* Dhoop */,
+				8E13F5D27E41A4403C2DCBF4 /* DhoopMac */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1973D38073754A6F30D3057B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				35A793EB6AFCC32F361DFB91 /* Assets.xcassets in Resources */,
+				2D0BB88DE6A41393472D2FDA /* housing.obj in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7467279E9EFCBF9EC37155DD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C48D09C61948AF1401F6476D /* Assets.xcassets in Resources */,
+				1BEDCC8C8D59A87B22A40D90 /* housing.obj in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CB2F6DA2A0CD2E402B3F1149 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				16BFBAA022743EC35A0B4AAD /* Calories.swift in Sources */,
+				BAEE6132DE3713995E3CE6AF /* Components.swift in Sources */,
+				0FCE3DE907B2E741CF69CB3A /* ContentView.swift in Sources */,
+				D47482CCF6CC664E76B49A7F /* Demo.swift in Sources */,
+				5DC6F1327C5433536CE54F27 /* DhoopApp.swift in Sources */,
+				7A473924C63900A7721E57FB /* History.swift in Sources */,
+				8D8BBC13ED6C61A3517393B2 /* Housing.swift in Sources */,
+				BA3230CBB73F1431389B2B32 /* NowView.swift in Sources */,
+				7352271B4CD59ED54CDD1003 /* Onboarding.swift in Sources */,
+				6BAF5DF6D5B60D0BFA0A94DD /* PairView.swift in Sources */,
+				B2FBF47D11201E2B19CE4F6C /* Profile.swift in Sources */,
+				4BA7245617656441F17455A4 /* Recorder.swift in Sources */,
+				5B988C4395B3163C6824B149 /* SensorLink.swift in Sources */,
+				7BAAB7926D4BC52A7E8D50BA /* SettingsView.swift in Sources */,
+				1E5C1B339B63487D9FE63310 /* TrendsView.swift in Sources */,
+				9514499E45439244439065E6 /* WearGuide.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F3215DC93712796AD8D78426 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC83E7FB354B164FFD6EA129 /* Calories.swift in Sources */,
+				CA7D50D7ADE84D666E07D1E3 /* Components.swift in Sources */,
+				D40EBACBED4B2985344E54A5 /* ContentView.swift in Sources */,
+				41BB81A451A34D2372A061E8 /* Demo.swift in Sources */,
+				605832DD6338F914F7FFE671 /* DhoopApp.swift in Sources */,
+				5F18502EC62E63C3F56613D6 /* History.swift in Sources */,
+				95FAEB3DFA5130E459A9501C /* Housing.swift in Sources */,
+				4AFB2FC481A0405A82C94E5A /* NowView.swift in Sources */,
+				30DB47C2E190B40E07BEA8D7 /* Onboarding.swift in Sources */,
+				5E0AA006A3996001FDDEA0E6 /* PairView.swift in Sources */,
+				0D84C45CDD4AE920561C2125 /* Profile.swift in Sources */,
+				9B765FDE70B4DEBF54C69DD2 /* Recorder.swift in Sources */,
+				978FE65937E34335FF5BDE73 /* SensorLink.swift in Sources */,
+				05A3BCE64B87ED9E9BA79028 /* SettingsView.swift in Sources */,
+				F6578EE1C5067B7895D84785 /* TrendsView.swift in Sources */,
+				918BA3819A2F1B3EE1384FCC /* WearGuide.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3800E156AD00867A27E9B315 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		80EB0D243FCA71D4BE815BE0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Support/DhoopMac.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				INFOPLIST_FILE = "Support/Info-macOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = edu.neu.ge1111.dhoop.mac;
+				PRODUCT_NAME = Dhoop;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		8265A50E4110F49F97548F7A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = T9L6S83393;
+				INFOPLIST_FILE = "Support/Info-iOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = edu.neu.ge1111.dhoop;
+				PRODUCT_NAME = Dhoop;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A2FDA75B710CB7B09C9E3213 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Support/DhoopMac.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				INFOPLIST_FILE = "Support/Info-macOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = edu.neu.ge1111.dhoop.mac;
+				PRODUCT_NAME = Dhoop;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		A344526F7A9624DCD82A74B2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = T9L6S83393;
+				INFOPLIST_FILE = "Support/Info-iOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = edu.neu.ge1111.dhoop;
+				PRODUCT_NAME = Dhoop;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C41CF51E4E82F32B568C32C3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0B0BB35BC11E2719F9B0B912 /* Build configuration list for PBXProject "Dhoop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C41CF51E4E82F32B568C32C3 /* Debug */,
+				3800E156AD00867A27E9B315 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		441AF9FDEFC6520E456B7D70 /* Build configuration list for PBXNativeTarget "Dhoop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A344526F7A9624DCD82A74B2 /* Debug */,
+				8265A50E4110F49F97548F7A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		61F005D78C4D7BA080A4989B /* Build configuration list for PBXNativeTarget "DhoopMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2FDA75B710CB7B09C9E3213 /* Debug */,
+				80EB0D243FCA71D4BE815BE0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B3A025700582564444A4C0DA /* Project object */;
+}

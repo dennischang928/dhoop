@@ -1,0 +1,9 @@
+# Team paperwork and course documents: kept locally, not in the repo
+/Dhoop/
+/project-brief.md
+/teamcontract-template.typ
+/teamcontract.typ
+
+# macOS / Google Drive clutter
+.DS_Store
+Icon?

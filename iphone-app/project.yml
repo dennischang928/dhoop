@@ -1,0 +1,68 @@
+# XcodeGen spec. Regenerate the Xcode project after editing:  xcodegen generate
+name: Dhoop
+options:
+  bundleIdPrefix: edu.neu.ge1111
+  deploymentTarget:
+    iOS: "17.0"
+    macOS: "14.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  # iPhone app. Set your Team under Signing & Capabilities before running on a phone.
+  Dhoop:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+      # 3D housing mesh (the repo's only copy; the host tool reads it too).
+      - path: Resources
+        buildPhase: resources
+        excludes: [README.md]
+    info:
+      path: Support/Info-iOS.plist
+      properties:
+        CFBundleDisplayName: Dhoop
+        NSBluetoothAlwaysUsageDescription: Dhoop uses Bluetooth to connect to your Dhoop band and show heart rate and orientation.
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        # Recordings (CSV files in Documents) show up in the Files app.
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+    settings:
+      base:
+        PRODUCT_NAME: Dhoop
+        PRODUCT_BUNDLE_IDENTIFIER: edu.neu.ge1111.dhoop
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+
+  # Same code as a Mac app, handy for testing BLE without a phone.
+  DhoopMac:
+    type: application
+    platform: macOS
+    sources:
+      - Sources
+      - path: Resources
+        buildPhase: resources
+        excludes: [README.md]
+    info:
+      path: Support/Info-macOS.plist
+      properties:
+        CFBundleDisplayName: Dhoop
+        NSBluetoothAlwaysUsageDescription: Dhoop uses Bluetooth to connect to your Dhoop band and show heart rate and orientation.
+    entitlements:
+      path: Support/DhoopMac.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.device.bluetooth: true
+    settings:
+      base:
+        PRODUCT_NAME: Dhoop
+        PRODUCT_BUNDLE_IDENTIFIER: edu.neu.ge1111.dhoop.mac
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_HARDENED_RUNTIME: NO
